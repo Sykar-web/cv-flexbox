@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ndyabakira Ezra - Resume</title>
+<style>
+     body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background:#f0f2f5;
+      color: #333;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      max-width:cover;
+      margin: 20px ;
+      gap: 20px;
+      align-items: stretch; 
+    }
+    .sidebar {
+      flex: 3 0 280px;
+      display: flex;
+      flex-flow: column; 
+      max-width: cover;
+      flex-direction: row;
+      gap: 5px;
+      justify-content: space-between; ;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      max-width: cover;
+    }
+
+    .sidebar .card {
+      background: #021e21;
+      color: white;
+      text-align: center;
+      justify-items: space-between;
+    }
+
+    .sidebar img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 4px solid #fff;
+    }
+
+    .sidebar h3 {
+      margin-top: 15px;
+      font-size: 18px;
+      color: #f39c12;
+      border-bottom: 1px solid rgba(255,255,255,0.4);
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+      text-align: left;
+    }
+
+    .sidebar p,
+    .sidebar ul {
+      font-size: 14px;
+      line-height: 1.6;
+      text-align: left;
+    }
+
+    .sidebar ul {
+      padding-left: 20px;
+    }
+
+    .sidebar a {
+      color: #1abc9c;
+      text-decoration: none;
+    }
+
+    .sidebar a:hover {
+      text-decoration: underline;
+    }
+    .main {
+      flex: 3 1 600px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      align-items: stretch;
+      max-height: 80vh;
+      overflow-y: auto; 
+    }
+
+    .main h1 {
+      font-size: 32px;
+      margin-bottom: 5px;
+      color: #2c3e50;
+    }
+    .main h2 {
+      font-size: 20px;
+      color: #16a085;
+      margin-top: 0;
+    }
+
+    .section h3 {
+      font-size: 18px;
+      border-left: 4px solid #3498db;
+      padding-left: 8px;
+      margin-bottom: 10px;
+      color: #e74c3c;
+    }
+
+    .section p {
+      font-size: 14px;
+      margin: 5px 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        padding: 10px;
+        background-color: lightskyblue;
+      }
+      .sidebar {flex-direction: column;
+        width: 100%;
+      }
+      .sidebar img {
+        width: 300px;
+        height: 250px;
+        border-radius: 60%;}}
+</style>
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <!-- Profile Card -->
+      <div class="card">
+        <img src="1.jpg" alt="Ndyabakira Ezra">
+        <h2>NDYABAKIRA<br><span style="color:#3498db;">EZRA</span></h2>
+        <h3>IT SPECIALIST</h3>
+      </div>
+
+      <!-- Bio -->
+      <div class="card">
+        <h3>BIO DATA</h3>
+        <p><b>Age:</b> 22<br><b>Marital status:</b> Single<br><b>Religion:</b> Anglican<br><b>Nationality:</b> Ugandan<br><b>Sex:</b> Male</p>
+      </div>
+
+      <!-- Contacts -->
+      <div class="card">
+        <h3>ADDRESS & CONTACTS</h3>
+        <p>Kampala<br>Kasubi Zone 11<br>0748372023<br>0787708733<br>
+          <a href="mailto:ezrasykar@gmail.com">ezrasykar@gmail.com</a><br>
+          <a href="mailto:ezrasychar1@gmail.com">ezrasychar1@gmail.com</a>
+        </p>
+      </div>
+
+      <!-- Hobbies -->
+      <div class="card">
+        <h3>HOBBIES & INTERESTS</h3>
+        <ul>
+          <li>Playing games</li>
+          <li>Swimming</li>
+          <li>Watching movies</li>
+          <li>Reading novels</li>
+        </ul>
+      </div>
+
+      <!-- Leadership -->
+      <div class="card">
+        <h3>LEADERSHIP</h3>
+        <p><strong>Kyaddondo Secondary School</strong>: <em>Information Prefect</em></p>
+        <p><b>Trinity High School</b>: <em>Academic Minister</em></p>
+      </div>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="main">
+      <div class="card section">
+        <h3>EDUCATION BACKGROUND</h3>
+        <p><b>Muni University</b> | P.O.Box 725, Arua</p>
+        <p>Bachelor’s degree in Information Technology</p>
+        <p><b>Kyaddondo Secondary School</b> | P.O.Box 25355, Kampala</p>
+        <p>Uganda Advanced Certificate of Education</p>
+        <p><b>Trinity High School</b> | P.O.Box 35125, Wakiso</p>
+        <p>Uganda Certificate of Education</p>
+      </div>
+
+      <div class="card section">
+        <h3>EXPERIENCES</h3>
+        <p><b>Assisted in deploying and configuring desktops, printers, and network devices</b><br>Nov 2022 - Jan 2023</p>
+        <p><b>Provided first-level IT support for local government staff, resolving tickets via ServiceNow</b><br>Jan 2025 - May 2025</p>
+      </div>
+
+      <div class="card section">
+        <h3>REFEREES</h3>
+        <p><b>Nabukeera Edith</b><br><b>Tel:</b> 0752062910</p>
+        <p><b>Kemigisha Vannesa</b><br><b>Tel:</b> 0768989355</p>
+        <p><b>Wasswa Adonio</b><br><b>Tel:</b> 0754811739</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
